@@ -1,0 +1,5 @@
+{
+  "name": "ResignRight: Multi-Agent Letter System",
+  "description": "A collaborative AI writing system that uses a 7-role multi-agent workflow to craft professional resignation letters.",
+  "requestFramePermissions": []
+}
